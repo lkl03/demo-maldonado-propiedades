@@ -1,2 +1,7 @@
-# demo-maldonado-propiedades
-Demo web para Maldonado Propiedades — diseñada por eterlab.
+# Maldonado Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
